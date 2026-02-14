@@ -1,3 +1,5 @@
+"use client"; // <-- ADD THIS LINE AT THE VERY TOP
+
 import { useEffect, useState } from "react";
 
 export default function Home() {
